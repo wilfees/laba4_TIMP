@@ -1,0 +1,22 @@
+# TLS-сертификаты (self-signed, не для публикации)
+nginx/certs/*.crt
+nginx/certs/*.key
+
+# Переменные окружения
+.env
+frontend/.env
+
+# Локальные служебные скрипты
+set-claude-env.ps1
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Claude
+.claude/

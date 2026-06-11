@@ -1,0 +1,13 @@
+# Корневой .dockerignore — применяется к build-контексту nginx (context: .).
+# Не тащим в образ локальные зависимости/сборки/секреты.
+**/node_modules
+**/dist
+**/__pycache__
+**/*.pyc
+.venv
+.git
+.github
+nginx/certs/*.crt
+nginx/certs/*.key
+**/.env
+**/.env.local
